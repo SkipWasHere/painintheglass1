@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pane in the Glass | Window Cleaning Paisley & Glasgow</title>
+    <meta
+      name="description"
+      content="Professional, reliable window cleaning service in Paisley and the wider Glasgow area. Sparkling results for homes and businesses."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (function () {
+        var stored = localStorage.getItem("painintheglass-theme");
+        if (stored === "light" || stored === "dark") document.documentElement.setAttribute("data-theme", stored);
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand">
+          <span class="brand-name">Pane in the Glass</span>
+        </a>
+        <nav class="nav">
+          <a href="#services">Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#about">About</a>
+          <a href="#testimonials">Reviews</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode">
+            <span class="theme-icon theme-icon--dark" aria-hidden="true">🌙</span>
+            <span class="theme-icon theme-icon--light" aria-hidden="true">☀️</span>
+          </button>
+          <a href="#contact" class="nav-cta">Get a Quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Crystal‑clear window cleaning in Paisley & Glasgow.</h1>
+            <p>
+              Reliable, professional window cleaning for homes and small businesses across
+              Paisley and the wider Glasgow area. Fully insured, attention to detail, and a
+              streak‑free finish every time.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn primary">Request a free quote</a>
+              <a href="#services" class="btn ghost">View services</a>
+            </div>
+            <div class="hero-meta">
+              <span>✓ Residential & commercial</span>
+              <span>✓ Flexible booking</span>
+              <span>✓ Local Paisley business</span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="glass-card">
+              <div class="glass-card-main">
+                <h2>Next‑day availability</h2>
+                <p>Paisley & Glasgow west • From £15 per clean</p>
+              </div>
+              <div class="glass-card-grid">
+                <div>
+                  <span class="stat-label">Average rating</span>
+                  <span class="stat-value" id="stat-rating">—</span>
+                </div>
+                <div>
+                  <span class="stat-label">Homes serviced</span>
+                  <span class="stat-value" id="stat-count">—</span>
+                </div>
+                <div>
+                  <span class="stat-label">On‑time visits</span>
+                  <span class="stat-value" id="stat-ontime">98%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <header class="section-header">
+            <h2>Window cleaning services</h2>
+            <p>
+              Simple, transparent pricing for homes and small businesses in Paisley and
+              Glasgow.
+            </p>
+          </header>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Residential window cleaning</h3>
+              <p>
+                Regular or one‑off cleans for flats, terraced homes, semis and detached
+                properties. Frames, sills and doors included as standard.
+              </p>
+              <ul>
+                <li>Interior & exterior glass</li>
+                <li>Safe, ladder‑aware methods</li>
+                <li>Flexible schedules – monthly, bi‑monthly or quarterly</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Commercial & shopfronts</h3>
+              <p>
+                First impressions matter. Keep your shopfront or office sparkling with
+                reliable early‑morning or evening cleans.
+              </p>
+              <ul>
+                <li>Retail units & cafés</li>
+                <li>Offices & shared entrances</li>
+                <li>Out‑of‑hours visits available</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Additional exterior cleaning</h3>
+              <p>
+                Add‑on services to keep the whole exterior of your property looking its
+                best.
+              </p>
+              <ul>
+                <li>Conservatory glass & roofs</li>
+                <li>Fascias, soffits & uPVC</li>
+                <li>Gutter line and frame wipe‑downs</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gallery">
+        <div class="container">
+          <header class="section-header">
+            <h2>Recent work</h2>
+            <p>A glimpse of the results you can expect from Pane in the Glass.</p>
+          </header>
+          <div class="gallery-grid">
+            <div class="gallery-item gallery-item--placeholder">
+              <span>Before / After – house front</span>
+              <p>Add your own photos here.</p>
+            </div>
+            <div class="gallery-item gallery-item--placeholder">
+              <span>Shopfront – Paisley</span>
+              <p>Replace with a real job photo.</p>
+            </div>
+            <div class="gallery-item gallery-item--placeholder">
+              <span>Conservatory glass</span>
+              <p>Show off a conservatory clean.</p>
+            </div>
+            <div class="gallery-item gallery-item--placeholder">
+              <span>Upper‑floor windows</span>
+              <p>Demonstrate reach and finish.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="about">
+        <div class="container two-column">
+          <div>
+            <h2>Local, reliable and fully insured.</h2>
+            <p>
+              Pane in the Glass is a local window cleaning service based in Paisley, serving
+              the wider Glasgow area. You get friendly, punctual service with a consistent,
+              high‑quality finish on every visit.
+            </p>
+            <p>
+              We use professional‑grade equipment and pure water for a spotless, streak‑free
+              result on glass, frames and doors.
+            </p>
+            <div class="trust-badges">
+              <span>✓ Fully insured</span>
+              <span>✓ Text reminders available</span>
+              <span>✓ No‑mess guarantee</span>
+            </div>
+          </div>
+          <div class="list-block">
+            <h3>Why customers choose us</h3>
+            <ul>
+              <li>Always on time, with text reminders available</li>
+              <li>Respect for your property and neighbours</li>
+              <li>Clear, upfront pricing – no surprises</li>
+              <li>Friendly, approachable and easy to contact</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how-it-works">
+        <div class="container two-column">
+          <div>
+            <h2>How it works</h2>
+            <ol class="steps-list">
+              <li>
+                <strong>1. Request a quote</strong>
+                <p>Send a quick message with your address, property type and how often you’d like a clean.</p>
+              </li>
+              <li>
+                <strong>2. Agree a visit time</strong>
+                <p>We’ll confirm a day and time window that suits you, with text reminders available.</p>
+              </li>
+              <li>
+                <strong>3. Streak‑free clean</strong>
+                <p>We clean your glass, frames and doors, tidy up and confirm everything is to your standard.</p>
+              </li>
+            </ol>
+          </div>
+          <div class="card guarantee-card">
+            <h3>Streak‑free guarantee</h3>
+            <p>
+              If you’re not happy with the finish on your windows, let us know within 24 hours and we’ll return
+              to put it right.
+            </p>
+            <ul class="guarantee-list">
+              <li>No long‑term contracts – cancel anytime</li>
+              <li>Respectful of your property, gates and gardens</li>
+              <li>Clear communication before every visit</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="container">
+          <header class="section-header">
+            <h2>Pricing</h2>
+            <p>
+              Transparent pricing for homes and small businesses. The guide below is a placeholder –
+              we’ll update it once you share your price list.
+            </p>
+          </header>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Standard homes</h3>
+              <p>Example: terraced or semi‑detached properties, exterior only.</p>
+              <ul>
+                <li><strong>From: £XX</strong> per clean</li>
+                <li>Frames, sills and doors included</li>
+                <li>Monthly or bi‑monthly options</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Flats & apartments</h3>
+              <p>Example: ground and first‑floor flats in Paisley and Glasgow.</p>
+              <ul>
+                <li><strong>From: £XX</strong> per visit</li>
+                <li>Communal entrances available</li>
+                <li>Discounts for building blocks</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Shops & small businesses</h3>
+              <p>Example: shopfronts, salons, cafés and small offices.</p>
+              <ul>
+                <li><strong>From: £XX</strong> per clean</li>
+                <li>Early‑morning or evening slots</li>
+                <li>Regular routes in Paisley & Glasgow west</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="quote-helper card">
+            <h3>Quick quote helper (estimate only)</h3>
+            <p class="quote-helper-text">
+              Choose your property type and how many exterior windows you have to get an
+              approximate price range. We’ll confirm the exact price when you contact us.
+            </p>
+            <form class="quote-form" id="quote-form">
+              <div class="form-row">
+                <label for="quote-type">Property type</label>
+                <select id="quote-type" name="quote-type">
+                  <option value="flat">Flat / apartment</option>
+                  <option value="terraced">Terraced house</option>
+                  <option value="semi">Semi‑detached</option>
+                  <option value="detached">Detached house</option>
+                  <option value="shop">Shopfront / small business</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="quote-windows">Approx. number of exterior windows</label>
+                <input
+                  id="quote-windows"
+                  name="quote-windows"
+                  type="number"
+                  min="1"
+                  max="60"
+                  step="1"
+                  placeholder="E.g. 10"
+                />
+              </div>
+              <button type="submit" class="btn ghost full-width">Calculate estimate</button>
+              <p class="quote-result" id="quote-result">
+                Enter details above to see an estimated range.
+              </p>
+              <p class="quote-note">
+                This is a guide only – final prices may vary depending on access, frequency and
+                any additional services.
+              </p>
+            </form>
+          </div>
+
+          <div class="card business-card">
+            <h3>For shops & small businesses</h3>
+            <p>
+              Keep your shopfront, salon or office entrance looking sharp with regular, reliable cleans timed
+              around your opening hours.
+            </p>
+            <ul>
+              <li>Early‑morning and evening slots available</li>
+              <li>Shopfronts, cafés, salons and offices</li>
+              <li>Simple monthly invoices and payment by bank transfer</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="areas">
+        <div class="container two-column">
+          <div>
+            <h2>Areas we cover</h2>
+            <p>
+              Based in Paisley and serving these postcode areas regularly.
+            </p>
+            <ul class="areas-list">
+              <li><strong>PA1</strong> – Paisley town centre & surrounding</li>
+              <li><strong>PA2</strong> – Paisley west & Renfrew</li>
+              <li><strong>PA3</strong> – Paisley north & Linwood</li>
+              <li><strong>G78</strong> – Renfrewshire (Renfrew, Inchinnan)</li>
+              <li><strong>G51</strong> – Glasgow south‑west (Govan, Ibrox, Cessnock)</li>
+            </ul>
+            <p class="areas-note">
+              Not sure if you're in range? Get in touch with your postcode and we'll let you know.
+            </p>
+          </div>
+          <div class="card area-map-card">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d17909.5!2d-4.45!3d55.85!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x488815562056ceeb%3A0x71e1b81ec2e66522!2sPaisley!5e0!3m2!1sen!2suk!4v1700000000000!5m2!1sen!2suk"
+              width="100%"
+              height="100%"
+              style="border:0; border-radius: 14px; min-height: 320px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              class="area-map-embed"
+              title="Service area map - PA1, PA2, PA3, G78, G51"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="testimonials">
+        <div class="container two-column">
+          <div>
+            <header class="section-header" style="text-align: left; margin-left: 0">
+              <h2>What customers say</h2>
+              <p>
+                Reviews shown here come directly from customers who submit them on this page –
+                not pre‑written or purchased.
+              </p>
+            </header>
+            <div class="external-reviews">
+              <span>Read more reviews on:</span>
+              <a href="#" class="external-link">Google</a>
+              <a href="#" class="external-link">Facebook</a>
+            </div>
+            <div class="card-grid testimonials" data-reviews-list></div>
+            <p class="reviews-empty" data-reviews-empty>
+              No reviews have been added yet. Be the first to leave one below.
+            </p>
+          </div>
+          <div class="card review-form-card">
+            <h3>Leave a review</h3>
+            <p class="review-hint">
+              Have we cleaned your windows recently? Share your experience below and it will
+              appear on this page.
+            </p>
+            <form class="review-form" data-review-form>
+              <div class="form-row">
+                <label for="review-name">Name</label>
+                <input
+                  id="review-name"
+                  name="review-name"
+                  type="text"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+              <div class="form-row">
+                <label for="review-rating">Rating</label>
+                <select id="review-rating" name="review-rating">
+                  <option value="5">★★★★★ – Excellent</option>
+                  <option value="4">★★★★☆ – Very good</option>
+                  <option value="3">★★★☆☆ – Good</option>
+                  <option value="2">★★☆☆☆ – Okay</option>
+                  <option value="1">★☆☆☆☆ – Poor</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="review-message">Review</label>
+                <textarea
+                  id="review-message"
+                  name="review-message"
+                  rows="4"
+                  placeholder="Tell us about the service you received."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn primary full-width" data-review-submit>
+                Submit review
+              </button>
+              <p class="review-error" data-review-error hidden></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container two-column">
+          <div>
+            <h2>Questions people often ask</h2>
+            <div class="faq-list">
+              <div class="faq-item">
+                <h3>Do I need to be home when you clean?</h3>
+                <p>
+                  Not usually. As long as we have safe access to the areas we’re cleaning, we can get the job
+                  done while you’re out and send a confirmation afterwards.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h3>What happens if it’s raining?</h3>
+                <p>
+                  Light rain doesn’t affect the quality of the clean. In heavy rain or high winds we’ll
+                  reschedule and let you know as early as possible.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h3>How often should I get my windows cleaned?</h3>
+                <p>
+                  Most customers choose monthly or every 6–8 weeks. We’ll recommend a schedule based on your
+                  property and budget.
+                </p>
+              </div>
+              <div class="faq-item">
+                <h3>How do I pay?</h3>
+                <p>
+                  You can pay by bank transfer, cash or card (where available). Regular customers are welcome
+                  to set up an automatic bank payment.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card referral-card">
+            <h3>Neighbour & friend referrals</h3>
+            <p>
+              Refer a neighbour, friend or family member within our service area and you’ll both receive money
+              off your next clean.
+            </p>
+            <ul>
+              <li>You get £X off your next visit</li>
+              <li>Your friend gets £X off their first clean</li>
+              <li>Applies to residential and small business customers</li>
+            </ul>
+            <p class="referral-note">Update the amounts above once you’ve decided on your referral offer.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="contact">
+        <div class="container two-column contact-section">
+          <div>
+            <h2>Request a free quote</h2>
+            <p>
+              Tell us a little about your property and location in Paisley or Glasgow and
+              we’ll get back to you with a no‑obligation quote.
+            </p>
+            <div class="contact-details">
+              <p><strong>Phone</strong> – <span>Your phone number here</span></p>
+              <p><strong>Email</strong> – <span>you@example.com</span></p>
+              <p><strong>WhatsApp</strong> – <span>Optional WhatsApp number</span></p>
+            </div>
+            <div class="payment-methods">
+              <p><strong>Payment options</strong></p>
+              <p>Bank transfer • Cash • Card (where available)</p>
+            </div>
+          </div>
+          <form class="card contact-form">
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" />
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="Your phone number" />
+            </div>
+            <div class="form-row">
+              <label for="address">Address / area</label>
+              <input
+                id="address"
+                name="address"
+                type="text"
+                placeholder="Street, postcode, area (e.g. Paisley, G51)"
+              />
+            </div>
+            <div class="form-row">
+              <label for="message">Details</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Tell us about your property and how often you’d like cleaning."
+              ></textarea>
+            </div>
+            <button type="submit" class="btn primary full-width">Send enquiry</button>
+            <p class="form-note">This form is for demonstration only – please call or email to book.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Pane in the Glass. All rights reserved.</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script>
+      // Set current year in footer
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Light / dark mode toggle
+      (function () {
+        var STORAGE_KEY = "painintheglass-theme";
+        var root = document.documentElement;
+
+        function getPreferred() {
+          var stored = localStorage.getItem(STORAGE_KEY);
+          if (stored === "light" || stored === "dark") return stored;
+          if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) return "light";
+          return "dark";
+        }
+
+        function setTheme(theme) {
+          root.setAttribute("data-theme", theme);
+          localStorage.setItem(STORAGE_KEY, theme);
+          var btn = document.getElementById("theme-toggle");
+          if (btn) {
+            btn.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+          }
+        }
+
+        function toggleTheme() {
+          var current = root.getAttribute("data-theme") || "dark";
+          setTheme(current === "dark" ? "light" : "dark");
+        }
+
+        setTheme(getPreferred());
+
+        var btn = document.getElementById("theme-toggle");
+        if (btn) btn.addEventListener("click", toggleTheme);
+      })();
+
+      // Live stats for hero card (from reviews)
+      window.refreshHeroStats = function () {
+        fetch("/api/stats")
+          .then(function (r) { return r.json(); })
+          .then(function (data) {
+            var ratingEl = document.getElementById("stat-rating");
+            var countEl = document.getElementById("stat-count");
+            var onTimeEl = document.getElementById("stat-ontime");
+            if (ratingEl) ratingEl.textContent = data.averageRating > 0 ? data.averageRating.toFixed(1) : "—";
+            if (countEl) countEl.textContent = data.totalReviews > 0 ? data.totalReviews + "+" : "—";
+            if (onTimeEl) onTimeEl.textContent = (data.onTimePercent || 98) + "%";
+          })
+          .catch(function () {});
+      };
+      refreshHeroStats();
+
+      // Simple quick quote helper – front‑end only estimate
+      const quoteForm = document.getElementById("quote-form");
+      const quoteResult = document.getElementById("quote-result");
+
+      if (quoteForm && quoteResult) {
+        quoteForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const type = document.getElementById("quote-type").value;
+          const windowsValue = document.getElementById("quote-windows").value;
+          const windows = Number(windowsValue);
+
+          if (!windows || windows <= 0) {
+            quoteResult.textContent =
+              "Please add roughly how many exterior windows you have.";
+            return;
+          }
+
+          let basePerWindow = 1.5;
+
+          if (type === "terraced") basePerWindow = 1.8;
+          if (type === "semi") basePerWindow = 2.0;
+          if (type === "detached") basePerWindow = 2.3;
+          if (type === "shop") basePerWindow = 2.5;
+
+          const low = Math.max(10, Math.round(windows * basePerWindow - 3));
+          const high = Math.round(windows * basePerWindow + 4);
+
+          quoteResult.textContent = `Estimated price: around £${low} – £${high} per clean.`;
+        });
+      }
+    </script>
+    <script src="reviews.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,21 @@
+{
+  "name": "pane-in-the-glass-site",
+  "version": "1.0.0",
+  "description": "Pane in the Glass – Paisley & Glasgow window cleaning website with real customer reviews.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "window-cleaning",
+    "paisley",
+    "glasgow",
+    "reviews"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
+
