@@ -234,36 +234,35 @@
           <header class="section-header">
             <h2>Pricing</h2>
             <p>
-              Transparent pricing for homes and small businesses. The guide below is a placeholder –
-              we’ll update it once you share your price list.
+              Transparent pricing: <strong>£2.50 per standard window</strong>, <strong>£3.50 per large window</strong> (e.g. patio, bay). Frames, sills and doors included.
             </p>
           </header>
           <div class="card-grid">
             <article class="card">
-              <h3>Standard homes</h3>
-              <p>Example: terraced or semi‑detached properties, exterior only.</p>
+              <h3>Standard windows</h3>
+              <p>Regular-sized windows, exterior only.</p>
               <ul>
-                <li><strong>From: £XX</strong> per clean</li>
+                <li><strong>£2.50</strong> per window</li>
                 <li>Frames, sills and doors included</li>
                 <li>Monthly or bi‑monthly options</li>
               </ul>
             </article>
             <article class="card">
-              <h3>Flats & apartments</h3>
-              <p>Example: ground and first‑floor flats in Paisley and Glasgow.</p>
+              <h3>Large windows</h3>
+              <p>Patio doors, bay windows, conservatory panels.</p>
               <ul>
-                <li><strong>From: £XX</strong> per visit</li>
+                <li><strong>£3.50</strong> per window</li>
                 <li>Communal entrances available</li>
-                <li>Discounts for building blocks</li>
+                <li>Discounts for regular cleans</li>
               </ul>
             </article>
             <article class="card">
-              <h3>Shops & small businesses</h3>
-              <p>Example: shopfronts, salons, cafés and small offices.</p>
+              <h3>Flats & homes</h3>
+              <p>We’ll quote based on number and size of windows.</p>
               <ul>
-                <li><strong>From: £XX</strong> per clean</li>
-                <li>Early‑morning or evening slots</li>
-                <li>Regular routes in Paisley & Glasgow west</li>
+                <li>Standard £2.50 / large £3.50 per window</li>
+                <li>One-off or regular schedules</li>
+                <li>PA1, PA2, PA3, G78, G51</li>
               </ul>
             </article>
           </div>
@@ -276,16 +275,6 @@
             </p>
             <form class="quote-form" id="quote-form">
               <div class="form-row">
-                <label for="quote-type">Property type</label>
-                <select id="quote-type" name="quote-type">
-                  <option value="flat">Flat / apartment</option>
-                  <option value="terraced">Terraced house</option>
-                  <option value="semi">Semi‑detached</option>
-                  <option value="detached">Detached house</option>
-                  <option value="shop">Shopfront / small business</option>
-                </select>
-              </div>
-              <div class="form-row">
                 <label for="quote-windows">Approx. number of exterior windows</label>
                 <input
                   id="quote-windows"
@@ -296,6 +285,14 @@
                   step="1"
                   placeholder="E.g. 10"
                 />
+              </div>
+              <div class="form-row">
+                <label for="quote-size">Window size</label>
+                <select id="quote-size" name="quote-size">
+                  <option value="standard">Standard – £2.50 per window</option>
+                  <option value="large">Large (e.g. patio, bay) – £3.50 per window</option>
+                  <option value="mix">Mix of both – about £2.80 per window</option>
+                </select>
               </div>
               <button type="submit" class="btn ghost full-width">Calculate estimate</button>
               <p class="quote-result" id="quote-result">
@@ -317,7 +314,7 @@
             <ul>
               <li>Early‑morning and evening slots available</li>
               <li>Shopfronts, cafés, salons and offices</li>
-              <li>Simple monthly invoices and payment by bank transfer</li>
+              <li><strong>Businesses must sign a contract and pay by direct debit.</strong> One-off cleans are allowed once; after that a contract is required.</li>
             </ul>
           </div>
         </div>
@@ -482,24 +479,19 @@
               Tell us a little about your property and location in Paisley or Glasgow and
               we’ll get back to you with a no‑obligation quote.
             </p>
-            <div class="contact-details">
-              <p><strong>Phone</strong> – <span>Your phone number here</span></p>
-              <p><strong>Email</strong> – <span>you@example.com</span></p>
-              <p><strong>WhatsApp</strong> – <span>Optional WhatsApp number</span></p>
-            </div>
             <div class="payment-methods">
               <p><strong>Payment options</strong></p>
               <p>Bank transfer • Cash • Card (where available)</p>
             </div>
           </div>
-          <form class="card contact-form">
+          <form class="card contact-form" id="contact-form" data-formspree-id="mykdzyak">
             <div class="form-row">
               <label for="name">Name</label>
-              <input id="name" name="name" type="text" placeholder="Your name" />
+              <input id="name" name="name" type="text" placeholder="Your name" required />
             </div>
             <div class="form-row">
               <label for="email">Email</label>
-              <input id="email" name="email" type="email" placeholder="you@example.com" />
+              <input id="email" name="email" type="email" placeholder="you@example.com" required />
             </div>
             <div class="form-row">
               <label for="phone">Phone</label>
@@ -521,10 +513,13 @@
                 name="message"
                 rows="4"
                 placeholder="Tell us about your property and how often you’d like cleaning."
+                required
               ></textarea>
             </div>
-            <button type="submit" class="btn primary full-width">Send enquiry</button>
-            <p class="form-note">This form is for demonstration only – please call or email to book.</p>
+            <div class="contact-form-message" id="contact-message" hidden>
+              <p class="contact-form-message-text" id="contact-message-text"></p>
+            </div>
+            <button type="submit" class="btn primary full-width" id="contact-submit">Send enquiry</button>
           </form>
         </div>
       </section>
@@ -589,34 +584,108 @@
       };
       refreshHeroStats();
 
-      // Simple quick quote helper – front‑end only estimate
+      // Quick quote helper – £2.50 standard / £3.50 large per window
       const quoteForm = document.getElementById("quote-form");
       const quoteResult = document.getElementById("quote-result");
 
       if (quoteForm && quoteResult) {
         quoteForm.addEventListener("submit", function (event) {
           event.preventDefault();
-          const type = document.getElementById("quote-type").value;
           const windowsValue = document.getElementById("quote-windows").value;
+          const sizeValue = (document.getElementById("quote-size") || {}).value;
           const windows = Number(windowsValue);
 
           if (!windows || windows <= 0) {
-            quoteResult.textContent =
-              "Please add roughly how many exterior windows you have.";
+            quoteResult.textContent = "Please add roughly how many exterior windows you have.";
             return;
           }
 
-          let basePerWindow = 1.5;
+          let pricePerWindow = 2.5;
+          if (sizeValue === "large") pricePerWindow = 3.5;
+          if (sizeValue === "mix") pricePerWindow = 2.8;
 
-          if (type === "terraced") basePerWindow = 1.8;
-          if (type === "semi") basePerWindow = 2.0;
-          if (type === "detached") basePerWindow = 2.3;
-          if (type === "shop") basePerWindow = 2.5;
+          const total = Math.round(windows * pricePerWindow);
+          const low = Math.max(10, total - 5);
+          const high = total + 5;
 
-          const low = Math.max(10, Math.round(windows * basePerWindow - 3));
-          const high = Math.round(windows * basePerWindow + 4);
+          quoteResult.textContent = "Estimated price: around £" + low + " – £" + high + " per clean.";
+        });
+      }
 
-          quoteResult.textContent = `Estimated price: around £${low} – £${high} per clean.`;
+      // Contact form – Formspree sends to your email (no SMTP needed)
+      const contactForm = document.getElementById("contact-form");
+      const contactSubmit = document.getElementById("contact-submit");
+      const contactMessage = document.getElementById("contact-message");
+      const contactMessageText = document.getElementById("contact-message-text");
+      const formspreeId = contactForm && contactForm.getAttribute("data-formspree-id");
+
+      function showContactMessage(text, isError) {
+        if (!contactMessage || !contactMessageText) return;
+        contactMessageText.textContent = text;
+        contactMessage.classList.toggle("contact-form-message--error", isError);
+        contactMessage.classList.toggle("contact-form-message--success", !isError);
+        contactMessage.hidden = false;
+      }
+
+      function hideContactMessage() {
+        if (contactMessage) contactMessage.hidden = true;
+      }
+
+      if (contactForm && contactSubmit) {
+        contactForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          hideContactMessage();
+          contactSubmit.disabled = true;
+          contactSubmit.textContent = "Sending…";
+
+          var name = (document.getElementById("name") || {}).value;
+          var email = (document.getElementById("email") || {}).value;
+          var phone = (document.getElementById("phone") || {}).value;
+          var address = (document.getElementById("address") || {}).value;
+          var message = (document.getElementById("message") || {}).value;
+
+          var body = { name: name, email: email, phone: phone, address: address, message: message };
+
+          var formspreeUrl = formspreeId && formspreeId !== "YOUR_FORMSPREE_FORM_ID"
+            ? "https://formspree.io/f/" + formspreeId
+            : null;
+
+          function onSuccess() {
+            contactForm.reset();
+            showContactMessage("Thanks – we’ll get back to you soon.", false);
+          }
+
+          function onError() {
+            showContactMessage("Something went wrong. Please try again later.", true);
+          }
+
+          if (formspreeUrl) {
+            fetch(formspreeUrl, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(body),
+            })
+              .then(function (r) { if (r.ok) return; throw new Error(); })
+              .then(onSuccess)
+              .catch(onError)
+              .finally(function () {
+                contactSubmit.disabled = false;
+                contactSubmit.textContent = "Send enquiry";
+              });
+          } else {
+            fetch("/api/contact", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(body),
+            })
+              .then(function (r) { return r.json(); })
+              .then(function () { onSuccess(); })
+              .catch(onError)
+              .finally(function () {
+                contactSubmit.disabled = false;
+                contactSubmit.textContent = "Send enquiry";
+              });
+          }
         });
       }
     </script>

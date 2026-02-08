@@ -763,6 +763,53 @@ textarea:focus {
   color: var(--text-soft);
 }
 
+.contact-form-message {
+  margin-bottom: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.contact-form-message-text {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.contact-form-message--success {
+  background: rgba(75, 167, 242, 0.15);
+  border: 1px solid rgba(75, 167, 242, 0.35);
+}
+
+.contact-form-message--success .contact-form-message-text {
+  color: var(--accent);
+}
+
+.contact-form-message--error {
+  background: rgba(255, 138, 128, 0.15);
+  border: 1px solid rgba(255, 138, 128, 0.4);
+}
+
+.contact-form-message--error .contact-form-message-text {
+  color: #ff8a80;
+}
+
+.form-success {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.form-error {
+  color: #ff8a80;
+  font-weight: 500;
+}
+
+.contact-details a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .site-footer {
   padding: 1.5rem 0 1.7rem;
   border-top: 1px solid var(--border-subtle);
